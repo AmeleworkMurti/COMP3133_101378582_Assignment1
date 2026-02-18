@@ -1,4 +1,4 @@
-// src/graphql/resolvers/index.js
+
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 

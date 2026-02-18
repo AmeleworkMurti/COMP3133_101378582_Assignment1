@@ -19,7 +19,7 @@ const employeeSchema = new mongoose.Schema(
 
     department: { type: String, required: true, trim: true },
 
-    employee_photo: { type: String, default: "" }, // Cloudinary URL later
+    employee_photo: { type: String, default: "" }, 
   },
   { timestamps: true }
 );
